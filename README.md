@@ -1,6 +1,6 @@
 # 🎬 filmarca
 
-[![filmarca: site vira filme](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmarca/guia/)
+[![filmarca: site vira filme](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmarca/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -75,4 +75,4 @@ MIT. As fontes embutidas (Inter e Sora) são SIL Open Font License. Fontes baixa
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-filmarca).
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-filmarca/guia/index.html).
