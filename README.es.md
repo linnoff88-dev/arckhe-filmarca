@@ -1,6 +1,6 @@
 # 🎬 filmarca
 
-[![filmarca: el sitio web se convierte en película](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![filmarca: el sitio web se convierte en película](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmarca/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ filmarca es una herramienta gratuita que convierte el sitio web de una empresa o
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-filmarca/
 
 ## Demo
 
@@ -27,7 +27,7 @@ La película de ARCKHÉ AI, hecha por la propia herramienta (8 escenas escritas 
 Necesita Node.js 22+, FFmpeg y Claude Code (`claude`) o Codex (`codex`) con sesión iniciada en la terminal.
 
 ```bash
-git clone https://github.com/linnoff88-dev/filmarca
+git clone https://github.com/linnoff88-dev/arckhe-filmarca
 cd filmarca
 npm i
 npx playwright install chromium

@@ -1,6 +1,6 @@
 # 🎬 filmarca
 
-[![filmarca: website becomes a film](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![filmarca: website becomes a film](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmarca/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ filmarca is a free tool that turns a company or product website into a short bra
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-filmarca/guia/en/**
 
 ## Demo
 
@@ -27,7 +27,7 @@ The ARCKHÉ AI film, made by the tool itself (8 scenes written by the AI, all ap
 Requires Node.js 22+, FFmpeg and Claude Code (`claude`) or Codex (`codex`) logged in on the terminal.
 
 ```bash
-git clone https://github.com/linnoff88-dev/filmarca
+git clone https://github.com/linnoff88-dev/arckhe-filmarca
 cd filmarca
 npm i
 npx playwright install chromium

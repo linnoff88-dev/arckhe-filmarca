@@ -12,5 +12,5 @@ site → DNA da marca → roteiro → cenas HyperFrames → MP4 16:9, 9:16 e 1:1
 5. Nenhuma chave de API lida: `grep -rnE "API_KEY|api.openai.com|api.anthropic.com" src bin` → vazio.
 6. `--lang en` e `--lang es` geram textos no idioma (roteiro.json com lang correto).
 7. Demo do ARCKHÉ AI gerado PELA ferramenta (nêo à mêo) em `docs/demo-16x9.mp4` + gif.
-8. Repo `linnoff88-dev/filmarca` no ar; `https://linnoff88-dev.github.io/ `/guia/en/`, `/guia/es/` → 200.
+8. Repo `linnoff88-dev/filmarca` no ar; `https://linnoff88-dev.github.io/arckhe-filmarca/ `/guia/en/`, `/guia/es/` → 200.
 9. Card no portal (ARCKHÉ AI) via atualiza-portal, push no origin.
