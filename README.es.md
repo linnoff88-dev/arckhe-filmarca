@@ -75,4 +75,4 @@ MIT. Las fuentes incluidas (Inter y Sora) son SIL Open Font License. Las fuentes
 
 ---
 
-Hecho por [ARCKHÉ AI](https://ARCKHÉ AI).
+Hecho por [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
