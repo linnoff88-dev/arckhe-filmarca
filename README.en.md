@@ -1,6 +1,6 @@
 # 🎬 filmarca
 
-[![filmarca: website becomes a film](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-filmarca/guia/en/)
+[![filmarca: website becomes a film](https://linnoff88-dev.github.io/arckhe-filmarca/guia/)](https://linnoff88-dev.github.io/arckhe-filmarca/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
