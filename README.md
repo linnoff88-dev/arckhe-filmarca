@@ -16,7 +16,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 ## Demo
 
-O filme do https://linnoff88-dev.github.io/arckhe-filmarca, feito pela própria ferramenta (8 cenas escritas pela IA, todas aprovadas na conferência, 2,7 min de ponta a ponta):
+O filme do https://linnoff88-dev.github.io/arckhe-filmarca,/ feito pela própria ferramenta (8 cenas escritas pela IA, todas aprovadas na conferência, 2,7 min de ponta a ponta):
 
 [![demo](docs/demo.gif)](docs/demo-pt-16x9.mp4)
 
